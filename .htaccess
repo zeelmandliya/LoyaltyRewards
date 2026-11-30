@@ -1,0 +1,5 @@
+# Block direct web access to secrets and internals
+<FilesMatch "^(\.env.*|.*\.md|.*\.sql)$">
+  Require all denied
+</FilesMatch>
+Options -Indexes

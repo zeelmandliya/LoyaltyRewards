@@ -23,7 +23,7 @@ PHP 8 (no framework) · MySQL/MariaDB (InnoDB) · plain HTML/CSS · Apache (XAMP
    - set `ADMIN_EMAIL` and `ADMIN_PASSWORD` (8+ characters)
    - leave `DB_USER=root` and `DB_PASS=` empty for default XAMPP; set `APP_DEBUG=1` while setting up.
 4. Open (http://localhost/demo/loyalty-rewards/) **On first load the app creates the database, tables, the admin account and sample products/rewards by itself.** (You can still import `database/schema.sql` manually in phpMyAdmin if you prefer.)
-5. Owner login: http://localhost/loyalty-rewards/admin/login.php (the email/password from `.env`).
+5. Owner login: http://localhost/demo/loyalty-rewards/admin/login.php (the email/password from `.env`).
 
 **Troubleshooting:** set `APP_DEBUG=1` in `.env`, then open `/diagnose.php` to see what the app sees (env file, database, admin account, sessions). Set `APP_DEBUG=0` afterwards.
 

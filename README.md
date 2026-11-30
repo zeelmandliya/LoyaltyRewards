@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Boxwell Rewards – Customer Loyalty Rewards System
 
 A web app that lets a factory owner turn every product box into a loyalty reward. Each box contains a unique one-time code. Customers register, enter the code to earn points, and spend points on rewards the owner defines. The owner has an admin area to generate codes, manage rewards, handle claims, and watch for fraud.
@@ -47,3 +48,6 @@ includes/CodeService.php all business rules (code gen, redeem, claims)
 database/schema.sql seed.php
 tests/run_tests.php
 ```
+=======
+# LoyaltyRewards
+>>>>>>> 3c5390ae5ab21322db003044e3a7654dd4796ad8

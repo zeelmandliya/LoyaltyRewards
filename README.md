@@ -2,7 +2,7 @@
 # Boxwell Rewards – Customer Loyalty Rewards System
 
 A web app that lets a factory owner turn every product box into a loyalty reward. Each box contains a unique one-time code. Customers register, enter the code to earn points, and spend points on rewards the owner defines. The owner has an admin area to generate codes, manage rewards, handle claims, and watch for fraud.
-
+**Local Link:** (http://localhost/demo/loyalty-rewards/)
 **Deployed link:** _TODO – add your URL here (see "Deployment" below)_
 
 ## How it solves the brief
@@ -22,7 +22,7 @@ PHP 8 (no framework) · MySQL/MariaDB (InnoDB) · plain HTML/CSS · Apache (XAMP
    - set `CODE_PEPPER` to a long random string (16+ characters)
    - set `ADMIN_EMAIL` and `ADMIN_PASSWORD` (8+ characters)
    - leave `DB_USER=root` and `DB_PASS=` empty for default XAMPP; set `APP_DEBUG=1` while setting up.
-4. Open http://localhost/loyalty-rewards/ . **On first load the app creates the database, tables, the admin account and sample products/rewards by itself.** (You can still import `database/schema.sql` manually in phpMyAdmin if you prefer.)
+4. Open (http://localhost/demo/loyalty-rewards/) **On first load the app creates the database, tables, the admin account and sample products/rewards by itself.** (You can still import `database/schema.sql` manually in phpMyAdmin if you prefer.)
 5. Owner login: http://localhost/loyalty-rewards/admin/login.php (the email/password from `.env`).
 
 **Troubleshooting:** set `APP_DEBUG=1` in `.env`, then open `/diagnose.php` to see what the app sees (env file, database, admin account, sessions). Set `APP_DEBUG=0` afterwards.
